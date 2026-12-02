@@ -1,85 +1,112 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Bogbaka+Blessing+%F0%9F%91%8B;Software+Developer+%26+Problem+Solver" alt="Hi, I'm Bogbaka Blessing 👋 — Software Developer & Problem Solver" />
+# Hi, I'm Blessing Ogbaka Onyemowo 👋
 
-<br />
+### Junior Backend Developer | Python | FastAPI | Go
 
-<a href="https://github.com/bogbaka">
-  <img src="https://img.shields.io/badge/GitHub-%40bogbaka-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:ogbakablessingonyemowo@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ogbakablessingonyemowo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+I'm a junior backend developer passionate about building practical applications, REST APIs, and database-driven systems.
 
-</div>
+Python is my primary programming language, and I also use Go for backend development. I enjoy solving problems, learning software engineering best practices, and building applications that address real-world needs.
 
-**I design and build reliable software that turns complex requirements into clean, production-ready products—for clients and teams who need results they can ship with confidence.**
-
-<!-- DEMO GIF / SCREENSHOT -->
-<!-- Replace the line below with your demo asset, e.g. ![Demo](assets/demo.gif) -->
-> **Demo:** _[Add a demo GIF or screenshot here]_
+I'm currently developing my skills through personal and collaborative projects and seeking opportunities to contribute and grow as a software developer.
 
 ---
 
-## Tech Stack
+## 🛠️ Technical Skills
 
-<div align="center">
+**Programming Languages**
+- Python
+- Go
+- SQL
+- JavaScript
+- HTML & CSS
 
-**Languages**
+**Backend Development**
+- FastAPI
+- REST APIs
+- Gin
+- HTTP and JSON
+- CRUD Operations
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Databases**
+- SQLAlchemy
+- SQLite
+- PostgreSQL
 
-**Frameworks & Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## Featured Projects
-
-### FootySync
-
-A platform for syncing football data—keeping scores, fixtures, and team information consistent across sources in real time.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-FootySync-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bogbaka/FootySync.git)
-
-### ASAP
-
-A fast, focused application built to streamline everyday workflows and get tasks done without friction.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-ASAP-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bogbaka/ASAP.git)
-
-### Delivery Dashboard
-
-An analytics dashboard that gives teams clear, real-time visibility into deliveries, status, and performance.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-Delivery_Dashboard-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bogbaka/delivery-dashboard.git)
+**Testing & Developer Tools**
+- Pytest
+- Go Testing
+- Git & GitHub
+- Linux
+- VS Code
+- Uvicorn
+- cURL
 
 ---
 
-## GitHub Stats
+## 🚀 Featured Projects
 
-<div align="center">
+### 1. Delivery Dashboard
+**Python | FastAPI | SQLAlchemy | SQLite | Pytest**
 
-<img src="https://github-readme-stats.vercel.app/api?username=bogbaka&show_icons=true&theme=radical" alt="Bogbaka's GitHub stats" />
+A collaborative delivery management application.
 
-</div>
+- Customer, driver, and delivery management.
+- Delivery status tracking.
+- Search and filtering.
+- Dashboard and reporting features.
+- 89 automated tests passed during project verification.
+
+[View Repository](https://github.com/bogbaka/delivery-dashboard)
+
+### 2. ASAP — Messaging Application
+**Python | FastAPI | Flutter | PostgreSQL**
+
+A collaborative messaging application inspired by the WhatsApp communication experience.
+
+**Status:** In development.
+
+- Backend API development.
+- Authentication and OTP verification.
+- Mobile and backend integration.
+- Conversation and message functionality.
+
+[View Repository](https://github.com/bogbaka/ASAP)
+
+### 3. FootySync
+**Python**
+
+A football data synchronization project currently in development.
+
+**Status:** In development.
+
+[Explore My Repositories](https://github.com/bogbaka?tab=repositories)
+
+### 4. Go ASCII Art Projects
+**Go**
+
+A collection of programming projects exploring command-line applications, ASCII art rendering, input handling, and web development.
+
+**Status:** Completed projects.
+
+[Explore My Repositories](https://github.com/bogbaka?tab=repositories)
 
 ---
 
-## About the Author
+## 🎓 Education
 
-I'm **Bogbaka Blessing Onyemowo**, a software developer focused on building practical, high-quality products. I care about clean architecture, thoughtful user experience, and delivering work that creates measurable value for the people who use it.
+**Federal University Wukari**  
+B.Sc. Microbiology | 2025 – Present  
+Expected Graduation: 2028
 
-**Let's build something together.**
+---
 
-- **Email:** [ogbakablessingonyemowo@gmail.com](mailto:ogbakablessingonyemowo@gmail.com)
-- **GitHub:** [@bogbaka](https://github.com/bogbaka)
+## 🤝 Connect With Me
+
+- **Portfolio:** https://bogbaka.github.io/blessing-portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/blessing-ogbaka-b52516422
+- **GitHub:** https://github.com/bogbaka
+- **Email:** ogbakablessingonyemowo@gmail.com
+
+---
+
+*Learning, building, and improving one project at a time.*
